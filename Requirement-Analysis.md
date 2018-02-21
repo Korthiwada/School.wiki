@@ -52,6 +52,9 @@
 ##  Entity-Relationship(ER) Diagram:
 ![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%205/ER.jpg)
 
+## Collabaration Diagram:
+![](https://github.com/Korthiwada/School/blob/master/Labs/Collabaration.jpg)
+
 
 
 
