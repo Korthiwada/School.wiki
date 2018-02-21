@@ -28,7 +28,29 @@
 ## Use Case Diagram:
 ![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%202/Use%20Case.jpg)
 
+## Class Diagram:
+![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%203/Class%20Diagram..jpg)
 
+## State Diagram:
+![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%203/State%20Diagram.jpg)
+
+## Activity Diagram:
+![Admin](https://github.com/Korthiwada/School/blob/master/Labs/Lab%204/Activity%20Diagram%20Admin.jpg)
+![Student](https://github.com/Korthiwada/School/blob/master/Labs/Lab%204/Activity%20Diagram%20Student.jpg)
+
+## Sequence Diagram:
+![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%204/Sequence%20Diagram.jpg)
+
+## Data Flow Diagram: 
+
+### Level 0:
+![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%205/DFD%20Level-0.jpg)
+
+### Level 1:
+![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%205/DFD%20Level-1.jpeg)
+
+##  Entity-Relationship(ER) Diagram:
+![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%205/ER.jpg)
 
 
 
