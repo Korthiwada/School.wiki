@@ -1,1 +1,1 @@
-**School Automation**
+[About](https://github.com/Korthiwada/School/wiki/About)**School Automation**
