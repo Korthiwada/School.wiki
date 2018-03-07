@@ -56,8 +56,18 @@
 ![](https://github.com/Korthiwada/School/blob/master/Labs/Collabaration.jpg)
 
 ## Architectural Context Diagram:
+
 ![](https://github.com/Korthiwada/School/blob/master/Labs/ACD.jpg)
 
+![](https://github.com/Korthiwada/School/blob/master/Labs/ACD-1.jpg)
+
+![](https://github.com/Korthiwada/School/blob/master/Labs/ACD-2.jpg)
+
+![](https://github.com/Korthiwada/School/blob/master/Labs/ACD-3.jpg)
+
+## Component Diagram:
+
+![](https://github.com/Korthiwada/School/blob/master/Labs/Component%20diagram.jpg)
 
 
 
