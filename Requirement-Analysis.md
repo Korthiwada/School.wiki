@@ -55,6 +55,10 @@
 ## Collabaration Diagram:
 ![](https://github.com/Korthiwada/School/blob/master/Labs/Collabaration.jpg)
 
+## Architectural Context Diagram:
+![](https://github.com/Korthiwada/School/blob/master/Labs/ACD.jpg)
+
+
 
 
 
