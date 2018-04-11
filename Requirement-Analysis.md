@@ -26,7 +26,7 @@
     • NodeJS Application
 
 ## Use Case Diagram:
-![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%202/Use%20Case.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%202/Use%20Case.jpg)
 
 ## Class Diagram:
 ![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%203/Class%20Diagram..jpg)
