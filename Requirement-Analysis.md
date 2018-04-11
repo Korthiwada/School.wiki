@@ -29,45 +29,45 @@
 ![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%202/Use%20Case.jpg)
 
 ## Class Diagram:
-![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%203/Class%20Diagram..jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%203/Class%20Diagram..jpg)
 
 ## State Diagram:
-![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%203/State%20Diagram.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%203/State%20Diagram.jpg)
 
 ## Activity Diagram:
-![Admin](https://github.com/Korthiwada/School/blob/master/Labs/Lab%204/Activity%20Diagram%20Admin.jpg)
-![Student](https://github.com/Korthiwada/School/blob/master/Labs/Lab%204/Activity%20Diagram%20Student.jpg)
+![Admin](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%204/Activity%20Diagram%20Admin.jpg)
+![Student](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%204/Activity%20Diagram%20Student.jpg)
 
 ## Sequence Diagram:
-![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%204/Sequence%20Diagram.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%204/Sequence%20Diagram.jpg)
 
 ## Data Flow Diagram: 
 
 ### Level 0:
-![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%205/DFD%20Level-0.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%205/DFD%20Level-0.jpg)
 
 ### Level 1:
-![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%205/DFD%20Level-1.jpeg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%205/DFD%20Level-1.jpeg)
 
 ##  Entity-Relationship(ER) Diagram:
-![](https://github.com/Korthiwada/School/blob/master/Labs/Lab%205/ER.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Lab%205/ER.jpg)
 
 ## Collabaration Diagram:
-![](https://github.com/Korthiwada/School/blob/master/Labs/Collabaration.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Collabaration.jpg)
 
 ## Architectural Context Diagram:
 
-![](https://github.com/Korthiwada/School/blob/master/Labs/ACD.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/ACD.jpg)
 
-![](https://github.com/Korthiwada/School/blob/master/Labs/ACD-1.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/ACD-1.jpg)
 
-![](https://github.com/Korthiwada/School/blob/master/Labs/ACD-2.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/ACD-2.jpg)
 
-![](https://github.com/Korthiwada/School/blob/master/Labs/ACD-3.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/ACD-3.jpg)
 
 ## Component Diagram:
 
-![](https://github.com/Korthiwada/School/blob/master/Labs/Component%20diagram.jpg)
+![](https://github.com/Korthiwada/School/blob/master/Design%20Docs/Component%20diagram.jpg)
 
 
 
